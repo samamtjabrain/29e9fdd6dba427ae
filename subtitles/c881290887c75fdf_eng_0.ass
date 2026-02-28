@@ -1,0 +1,243 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:34.52,0:00:36.52,Default,,0,0,0,,{\i1}[country guitar music playing]{\i0}
+Dialogue: 0,0:00:41.89,0:00:44.68,Default,,0,0,0,,{\i1}[woman] Come on, Hank, {\i0}\N{\i1}that scarecrow was a gift.{\i0}
+Dialogue: 0,0:00:44.98,0:00:47.02,Default,,0,0,0,,{\i1}Jake was just trying to be neighborly.{\i0}
+Dialogue: 0,0:00:47.48,0:00:49.77,Default,,0,0,0,,{\i1}Irrigating each other's crops,{\i0}\N{\i1}that's neighborly.{\i0}
+Dialogue: 0,0:00:50.19,0:00:51.82,Default,,0,0,0,,{\i1}Sharing feed, that's neighborly.{\i0}
+Dialogue: 0,0:00:52.06,0:00:56.48,Default,,0,0,0,,{\i1}That thing out there,{\i0}\N{\i1}that's just a damn eyesore.{\i0}
+Dialogue: 0,0:00:57.35,0:00:58.18,Default,,0,0,0,,{\i1}One more slice, hon?{\i0}
+Dialogue: 0,0:00:58.98,0:01:01.52,Default,,0,0,0,,{\i1}[sighs] Another bite and I'd burst.{\i0}
+Dialogue: 0,0:01:02.10,0:01:04.10,Default,,0,0,0,,{\i1}[beeping]{\i0}
+Dialogue: 0,0:01:09.44,0:01:11.48,Default,,0,0,0,,{\i1}-Ah, damn.{\i0}\N{\i1}-What is it, Hank?{\i0}
+Dialogue: 0,0:01:11.56,0:01:12.98,Default,,0,0,0,,{\i1}Jenkins' cows again?{\i0}
+Dialogue: 0,0:01:13.81,0:01:15.02,Default,,0,0,0,,{\i1}Afraid not, honey.{\i0}
+Dialogue: 0,0:01:15.14,0:01:17.93,Default,,0,0,0,,{\i1}Looks like we got holes{\i0}\N{\i1}along the pasture fence again.{\i0}
+Dialogue: 0,0:01:18.10,0:01:20.68,Default,,0,0,0,,{\i1}Looks like there's a few more{\i0}\N{\i1}out past the back fields.{\i0}
+Dialogue: 0,0:01:21.31,0:01:24.19,Default,,0,0,0,,{\i1}Yeah. Give Mel a ring,{\i0}\N{\i1}make sure she's aware.{\i0}
+Dialogue: 0,0:01:24.98,0:01:25.81,Default,,0,0,0,,{\i1}Better get movin'.{\i0}
+Dialogue: 0,0:01:26.10,0:01:28.56,Default,,0,0,0,,{\i1}Don't like having our property line{\i0}\N{\i1}exposed like that.{\i0}
+Dialogue: 0,0:01:30.81,0:01:35.44,Default,,0,0,0,,{\i1}You be careful out there, Henry Graves!{\i0}\N{\i1}Mel, are you readin' me?{\i0}
+Dialogue: 0,0:02:01.02,0:02:02.19,Default,,0,0,0,,{\i1}Systems all online.{\i0}
+Dialogue: 0,0:02:04.27,0:02:06.23,Default,,0,0,0,,{\i1}[Beth] {\i0}<span style="style2">Green across the board here, {\i0}\N<span style="style2">honey.{\i0}
+Dialogue: 0,0:02:13.44,0:02:15.44,Default,,0,0,0,,{\i1}[chickens squawk]{\i0}
+Dialogue: 0,0:02:17.52,0:02:18.69,Default,,0,0,0,,{\i1}[Henry] Thing's ugly as sin{\i0}
+Dialogue: 0,0:02:18.77,0:02:20.77,Default,,0,0,0,,{\i1}-and doesn't even scare crows.{\i0}\N{\i1}-[crows caw]{\i0}
+Dialogue: 0,0:02:20.85,0:02:23.27,Default,,0,0,0,,{\i1}[Beth] {\i0}<span style="style2">If you hate it so much,{\i0}\N<span style="style2">why don't you just pull it out?{\i0}
+Dialogue: 0,0:02:23.35,0:02:26.02,Default,,0,0,0,,{\i1}[Henry] I already tried that, {\i0}\N{\i1}it's not budging.{\i0}
+Dialogue: 0,0:02:26.31,0:02:28.31,Default,,0,0,0,,{\i1}-We're just gonna have to move.{\i0}\N{\i1}-[cows mooing]{\i0}
+Dialogue: 0,0:02:29.69,0:02:34.11,Default,,0,0,0,,{\i1}[Henry] I'm coming up on the breach, hon.{\i0}\N{\i1}Darn cows are in front of it.{\i0}
+Dialogue: 0,0:02:35.31,0:02:37.27,Default,,0,0,0,,{\i1}[Beth] {\i0}<span style="style2">I told you{\i0}\N<span style="style2">to move 'em closer to the house.{\i0}
+Dialogue: 0,0:02:37.35,0:02:42.39,Default,,0,0,0,,{\i1}[Henry] Go on, get outta here. Shoo!{\i0}
+Dialogue: 0,0:02:42.77,0:02:48.31,Default,,0,0,0,,{\i1}Moving the herd ain't a quick job, hon.{\i0}\N{\i1}And I'm a little busy right now.{\i0}
+Dialogue: 0,0:02:48.39,0:02:49.89,Default,,0,0,0,,{\i1}[slurps]{\i0}
+Dialogue: 0,0:02:52.85,0:02:53.68,Default,,0,0,0,,{\i1}[moos]{\i0}
+Dialogue: 0,0:02:53.77,0:02:55.60,Default,,0,0,0,,{\i1}[electric humming]{\i0}
+Dialogue: 0,0:02:55.69,0:02:56.73,Default,,0,0,0,,{\i1}[roars]{\i0}
+Dialogue: 0,0:03:01.48,0:03:02.48,Default,,0,0,0,,{\i1}Ah!{\i0}
+Dialogue: 0,0:03:06.44,0:03:07.40,Default,,0,0,0,,{\i1}Oh, shit!{\i0}
+Dialogue: 0,0:03:14.44,0:03:16.52,Default,,0,0,0,,{\i1}-[woman] {\i0}<span style="style2">Hank?{\i0}\N{\i1}-Yes, honey.{\i0}
+Dialogue: 0,0:03:16.94,0:03:19.15,Default,,0,0,0,,{\i1}Eastern corner's{\i0}\N{\i1}starting to show breaches too.{\i0}
+Dialogue: 0,0:03:20.10,0:03:22.14,Default,,0,0,0,,{\i1}[Hank] Jesus. More breaches?{\i0}
+Dialogue: 0,0:03:22.94,0:03:26.44,Default,,0,0,0,,{\i1}I don't know what it is, but something's{\i0}\N{\i1}got 'em real riled up today.{\i0}
+Dialogue: 0,0:03:28.73,0:03:30.23,Default,,0,0,0,,{\i1}I'm gonna need more help out here.{\i0}
+Dialogue: 0,0:03:30.31,0:03:32.14,Default,,0,0,0,,{\i1}All right, I'll get on the horn.{\i0}
+Dialogue: 0,0:03:32.23,0:03:34.23,Default,,0,0,0,,{\i1}-[country guitar music plays]{\i0}\N{\i1}-[chickens cluck]{\i0}
+Dialogue: 0,0:03:35.85,0:03:37.10,Default,,0,0,0,,{\i1}-[snores]{\i0}\N{\i1}-[woman] Jake?{\i0}
+Dialogue: 0,0:03:38.06,0:03:38.94,Default,,0,0,0,,{\i1}Jake!{\i0}
+Dialogue: 0,0:03:39.77,0:03:41.06,Default,,0,0,0,,{\i1}-{\i0}<span style="style1">Jake!{\i0}\N<span style="style1">-[gasps]{\i0}
+Dialogue: 0,0:03:42.10,0:03:43.35,Default,,0,0,0,,{\i1}Beth Graves just called.{\i0}
+Dialogue: 0,0:03:43.73,0:03:45.90,Default,,0,0,0,,{\i1}-Sounds like Hank could use a hand.{\i0}\N{\i1}-[sighs]{\i0}
+Dialogue: 0,0:03:45.98,0:03:48.81,Default,,0,0,0,,{\i1}I'm working on Carnigore,{\i0}\N{\i1}she ain't battle ready.{\i0}
+Dialogue: 0,0:03:48.89,0:03:51.72,Default,,0,0,0,,{\i1}Come on, Jake,{\i0}\N{\i1}she ain't never gonna be perfect.{\i0}
+Dialogue: 0,0:03:51.81,0:03:55.35,Default,,0,0,0,,{\i1}-Just get her out there.{\i0}\N{\i1}-Carnigore's a work of art, woman.{\i0}
+Dialogue: 0,0:03:55.69,0:03:59.36,Default,,0,0,0,,{\i1}-You don't just march it into battle.{\i0}\N{\i1}-You ain't no Michelangelo, Jake.{\i0}
+Dialogue: 0,0:03:59.85,0:04:00.77,Default,,0,0,0,,{\i1}You know that, right?{\i0}
+Dialogue: 0,0:04:01.27,0:04:02.48,Default,,0,0,0,,{\i1}I'm more of a Da Vinci,{\i0}
+Dialogue: 0,0:04:02.56,0:04:05.02,Default,,0,0,0,,{\i1}'cause I got a handle on the aesthetics{\i0}\N<span style="style2">and {\i0}{\i1}the mechanics.{\i0}
+Dialogue: 0,0:04:05.10,0:04:07.10,Default,,0,0,0,,{\i1}[laughs]{\i0}
+Dialogue: 0,0:04:10.39,0:04:11.39,Default,,0,0,0,,{\i1}[wife] {\i0}<span style="style2">How'd it go, Hank?{\i0}
+Dialogue: 0,0:04:11.64,0:04:13.06,Default,,0,0,0,,{\i1}Well, let's put it this way.{\i0}
+Dialogue: 0,0:04:13.27,0:04:16.81,Default,,0,0,0,,{\i1}The good news is that I'm moving{\i0}\N{\i1}the whole herd for you right now.{\i0}
+Dialogue: 0,0:04:17.64,0:04:21.06,Default,,0,0,0,,{\i1}What the hell?{\i0}\N{\i1}You seeing this up over the ridge?{\i0}
+Dialogue: 0,0:04:21.85,0:04:24.64,Default,,0,0,0,,{\i1}Yeah. Can't get a reading on it, though.{\i0}\N{\i1}Can you get closer?{\i0}
+Dialogue: 0,0:04:25.44,0:04:26.40,Default,,0,0,0,,{\i1}[Hank] Hang on.{\i0}
+Dialogue: 0,0:04:30.23,0:04:31.86,Default,,0,0,0,,{\i1}Holy shit!{\i0}
+Dialogue: 0,0:04:33.27,0:04:35.60,Default,,0,0,0,,{\i1}What? This can't be right.{\i0}
+Dialogue: 0,0:04:36.10,0:04:39.31,Default,,0,0,0,,{\i1}Sensors say we've got{\i0}\N{\i1}thousands of DeeBees incoming.{\i0}
+Dialogue: 0,0:04:39.39,0:04:42.43,Default,,0,0,0,,{\i1}Did you say thousands? Shit!{\i0}
+Dialogue: 0,0:04:42.56,0:04:44.48,Default,,0,0,0,,{\i1}Tell the others{\i0}\N{\i1}to meet me at the ridge line.{\i0}
+Dialogue: 0,0:04:46.06,0:04:48.98,Default,,0,0,0,,{\i1}And get the bunker open.{\i0}\N{\i1}Start bringing families in.{\i0}
+Dialogue: 0,0:04:55.85,0:04:58.64,Default,,0,0,0,,{\i1}-[Beth] {\i0}<span style="style2">Mel, you readin' me?{\i0}\N{\i1}-Yeah. Go ahead, Beth.{\i0}
+Dialogue: 0,0:04:58.77,0:05:01.27,Default,,0,0,0,,{\i1}[Beth] {\i0}<span style="style2">Hank needs you to get to the ridge{\i0}\N<span style="style2">as fast as you can.{\i0}
+Dialogue: 0,0:05:01.35,0:05:04.02,Default,,0,0,0,,{\i1}-A major swarm's about to break through.{\i0}\N<span style="style1">-On my way!{\i0}
+Dialogue: 0,0:05:06.94,0:05:09.86,Default,,0,0,0,,{\i1}[Mel] Sorry, sweetheart, playtime's over.{\i0}
+Dialogue: 0,0:05:16.23,0:05:17.06,Default,,0,0,0,,{\i1}That's right, Jenny.{\i0}
+Dialogue: 0,0:05:17.39,0:05:20.06,Default,,0,0,0,,{\i1}Any minute now, the whole damn valley's{\i0}\N{\i1}gonna be DeeBee central.{\i0}
+Dialogue: 0,0:05:20.52,0:05:22.48,Default,,0,0,0,,{\i1}Call Deb and Sarah,{\i0}\N{\i1}pick 'em up on your way.{\i0}
+Dialogue: 0,0:05:22.77,0:05:24.60,Default,,0,0,0,,{\i1}And then swing by Old Man Harrison.{\i0}
+Dialogue: 0,0:05:24.69,0:05:26.65,Default,,0,0,0,,{\i1}I don't care how drunk he is,{\i0}\N{\i1}just get him moving.{\i0}
+Dialogue: 0,0:05:27.60,0:05:31.06,Default,,0,0,0,,{\i1}Darlene. Jesus,{\i0}\N{\i1}I've been trying to tran you all night.{\i0}
+Dialogue: 0,0:05:31.14,0:05:33.85,Default,,0,0,0,,{\i1}Hank needs every mech{\i0}\N{\i1}you got up on the ridgeline ASAP.{\i0}
+Dialogue: 0,0:05:36.10,0:05:37.60,Default,,0,0,0,,{\i1}[Jake] Oh, fuck!{\i0}
+Dialogue: 0,0:05:38.77,0:05:41.23,Default,,0,0,0,,{\i1}Uh, Helen,{\i0}\N{\i1}you sure I'm in the right place?{\i0}
+Dialogue: 0,0:05:41.89,0:05:44.06,Default,,0,0,0,,{\i1}Is there a giant breach in front of you?{\i0}
+Dialogue: 0,0:05:44.14,0:05:46.72,Default,,0,0,0,,{\i1}-[Jake] {\i0}<span style="style2">Yeah.{\i0}\N{\i1}-Then you're in the right place.{\i0}
+Dialogue: 0,0:05:46.81,0:05:49.10,Default,,0,0,0,,{\i1}Just hold tight till Hank gets there.{\i0}
+Dialogue: 0,0:05:51.23,0:05:53.56,Default,,0,0,0,,{\i1}Get that pile of{\i0}\N{\i1}carnival scrap moving, Jake!{\i0}
+Dialogue: 0,0:05:53.64,0:05:55.10,Default,,0,0,0,,{\i1}Get off my back, old woman.{\i0}
+Dialogue: 0,0:05:55.19,0:05:58.57,Default,,0,0,0,,{\i1}[Hank] Will you two knock it off?{\i0}\N{\i1}We've got work to do.{\i0}
+Dialogue: 0,0:05:59.27,0:06:03.10,Default,,0,0,0,,{\i1}Not a lotta cover out here, Hank.{\i0}\N{\i1}Is this really the best place to hold?{\i0}
+Dialogue: 0,0:06:03.27,0:06:05.85,Default,,0,0,0,,{\i1}If we wanna buy time{\i0}\N{\i1}for the families to reach the bunker,{\i0}
+Dialogue: 0,0:06:05.94,0:06:07.61,Default,,0,0,0,,{\i1}it's gotta be here.{\i0}
+Dialogue: 0,0:06:07.89,0:06:09.35,Default,,0,0,0,,{\i1}Beth, who else is coming?{\i0}
+Dialogue: 0,0:06:09.44,0:06:12.69,Default,,0,0,0,,{\i1}Zing's cut off.{\i0}\N{\i1}The Camel brothers are pinned down.{\i0}
+Dialogue: 0,0:06:13.23,0:06:14.65,Default,,0,0,0,,{\i1}I'm sorry, Hank.{\i0}
+Dialogue: 0,0:06:15.44,0:06:17.27,Default,,0,0,0,,{\i1}Shit! Just the three of us?{\i0}
+Dialogue: 0,0:06:18.27,0:06:20.81,Default,,0,0,0,,{\i1}Well, at least I'll die{\i0}\N{\i1}young and beautiful.{\i0}
+Dialogue: 0,0:06:35.44,0:06:37.44,Default,,0,0,0,,{\i1}[rumbling]{\i0}
+Dialogue: 0,0:06:42.77,0:06:46.77,Default,,0,0,0,,{\i1}Lock and load, boys.{\i0}\N{\i1}It's time to see what you're made of.{\i0}
+Dialogue: 0,0:06:48.39,0:06:50.39,Default,,0,0,0,,{\i1}[intense orchestrated music plays]{\i0}
+Dialogue: 0,0:06:53.64,0:06:54.93,Default,,0,0,0,,{\i1}-Fire!{\i0}\N{\i1}-Yeah!{\i0}
+Dialogue: 0,0:07:00.64,0:07:01.72,Default,,0,0,0,,{\i1}[beeping]{\i0}
+Dialogue: 0,0:07:03.60,0:07:04.48,Default,,0,0,0,,{\i1}[laughs]{\i0}
+Dialogue: 0,0:07:16.69,0:07:20.07,Default,,0,0,0,,{\i1}-What's the status, Beth?{\i0}\N{\i1}-The Miller family and the Hutts are in.{\i0}
+Dialogue: 0,0:07:20.27,0:07:23.77,Default,,0,0,0,,{\i1}The Pennybone clan and the Priestleys said{\i0}\N{\i1}ETA 15 to 20.{\i0}
+Dialogue: 0,0:07:23.85,0:07:26.10,Default,,0,0,0,,{\i1}-Can you hold?{\i0}\N{\i1}-We'll do our damnedest.{\i0}
+Dialogue: 0,0:07:26.52,0:07:29.06,Default,,0,0,0,,{\i1}[Jake] Twenty minutes?{\i0}\N{\i1}We ain't gonna last two minutes out here.{\i0}
+Dialogue: 0,0:07:29.14,0:07:31.22,Default,,0,0,0,,{\i1}We're staying as long as it takes.{\i0}
+Dialogue: 0,0:07:32.56,0:07:34.98,Default,,0,0,0,,{\i1}Here comes a whole lot of ugly!{\i0}
+Dialogue: 0,0:07:36.44,0:07:39.36,Default,,0,0,0,,{\i1}-They're flanking us!{\i0}\N{\i1}-Don't let any of them get past you.{\i0}
+Dialogue: 0,0:07:43.64,0:07:45.52,Default,,0,0,0,,{\i1}There's too many!{\i0}\N{\i1}We can't cover 'em all.{\i0}
+Dialogue: 0,0:07:45.60,0:07:46.98,Default,,0,0,0,,{\i1}[beeping]{\i0}
+Dialogue: 0,0:07:47.56,0:07:49.64,Default,,0,0,0,,{\i1}[Henry] {\i0}<span style="style2">We're gonna need more ammo{\i0}\N<span style="style2">real soon, Beth.{\i0}
+Dialogue: 0,0:07:49.73,0:07:52.69,Default,,0,0,0,,{\i1}-Give me a sec, Hank.{\i0}\N{\i1}-You go. I got this, honey.{\i0}
+Dialogue: 0,0:07:54.10,0:07:55.02,Default,,0,0,0,,{\i1}[Beth] Hold tight, hon.{\i0}
+Dialogue: 0,0:07:59.77,0:08:04.19,Default,,0,0,0,,{\i1}Yeah. "Quit your job," they said.{\i0}\N{\i1}"Become a farmer."{\i0}
+Dialogue: 0,0:08:04.44,0:08:08.36,Default,,0,0,0,,{\i1}Never fucking mentioned{\i0}\N{\i1}the goddamn giant fucking insects!{\i0}
+Dialogue: 0,0:08:09.06,0:08:10.85,Default,,0,0,0,,{\i1}-[Jake] They just keep coming!{\i0}\N{\i1}-Fall back!{\i0}
+Dialogue: 0,0:08:12.64,0:08:13.56,Default,,0,0,0,,{\i1}Fuck!{\i0}
+Dialogue: 0,0:08:14.14,0:08:16.18,Default,,0,0,0,,{\i1}-I'm out of ammo!{\i0}\N{\i1}-And my missiles are dry!{\i0}
+Dialogue: 0,0:08:16.81,0:08:17.77,Default,,0,0,0,,{\i1}Come on, Beth.{\i0}
+Dialogue: 0,0:08:20.48,0:08:21.36,Default,,0,0,0,,{\i1}Yes!{\i0}
+Dialogue: 0,0:08:22.27,0:08:24.52,Default,,0,0,0,,{\i1}All right, Jake, go reload.{\i0}\N{\i1}We'll cover you.{\i0}
+Dialogue: 0,0:08:24.77,0:08:25.60,Default,,0,0,0,,{\i1}All right, I'm on it!{\i0}
+Dialogue: 0,0:08:28.89,0:08:31.64,Default,,0,0,0,,{\i1}Hank, the Franklins{\i0}\N{\i1}and the Beauregards are comin',{\i0}
+Dialogue: 0,0:08:31.73,0:08:33.06,Default,,0,0,0,,{\i1}but they ain't here yet.{\i0}
+Dialogue: 0,0:08:33.14,0:08:37.39,Default,,0,0,0,,{\i1}Some DeeBees are starting to slip through.{\i0}\N{\i1}The auto cannons are holding 'em back,{\i0}
+Dialogue: 0,0:08:37.48,0:08:41.65,Default,,0,0,0,,{\i1}-but if you can't hold the swarm there--{\i0}\N{\i1}-[Hank] {\i0}<span style="style2">We'll hold 'em, don't you worry.{\i0}
+Dialogue: 0,0:08:42.06,0:08:44.06,Default,,0,0,0,,{\i1}[generators power down]{\i0}
+Dialogue: 0,0:08:45.02,0:08:45.85,Default,,0,0,0,,{\i1}Shit!{\i0}
+Dialogue: 0,0:08:46.94,0:08:49.02,Default,,0,0,0,,{\i1}We're grabbing our ankles here, Hank.{\i0}
+Dialogue: 0,0:08:49.10,0:08:51.27,Default,,0,0,0,,{\i1}-What's taking Jake so long?{\i0}\N{\i1}-Jake?{\i0}
+Dialogue: 0,0:08:53.23,0:08:55.73,Default,,0,0,0,,{\i1}-Jake?{\i0}\N{\i1}-Yeah, I'm still reloading.{\i0}
+Dialogue: 0,0:08:55.81,0:08:58.19,Default,,0,0,0,,{\i1}Carnigore's built for precision, {\i0}\N{\i1}not speed.{\i0}
+Dialogue: 0,0:08:58.31,0:09:00.94,Default,,0,0,0,,{\i1}-[Helen] {\i0}<span style="style2">Jake, are you there?{\i0}\N{\i1}-Yeah, I'm here. Everything okay?{\i0}
+Dialogue: 0,0:09:01.31,0:09:02.60,Default,,0,0,0,,{\i1}The last truck's just pulled in.{\i0}
+Dialogue: 0,0:09:02.89,0:09:04.52,Default,,0,0,0,,{\i1}Grab the others{\i0}\N{\i1}and get your ass back here.{\i0}
+Dialogue: 0,0:09:04.94,0:09:07.19,Default,,0,0,0,,{\i1}You hear that, Hank? Everyone's in.{\i0}\N{\i1}Come on, let's go.{\i0}
+Dialogue: 0,0:09:08.48,0:09:12.61,Default,,0,0,0,,{\i1}Roger that, Jake!{\i0}\N{\i1}Mel, time to get the hell outta here.{\i0}
+Dialogue: 0,0:09:13.44,0:09:16.32,Default,,0,0,0,,{\i1}These bugs won't quit!{\i0}\N{\i1}They're coming from everywhere.{\i0}
+Dialogue: 0,0:09:20.19,0:09:21.86,Default,,0,0,0,,{\i1}Jake, we're not gonna make it.{\i0}
+Dialogue: 0,0:09:21.94,0:09:23.52,Default,,0,0,0,,{\i1}Get Carnigore in gear and get outta here.{\i0}
+Dialogue: 0,0:09:23.60,0:09:26.27,Default,,0,0,0,,{\i1}-But, Hank--{\i0}\N{\i1}-Save yourself, Jake.{\i0}
+Dialogue: 0,0:09:26.35,0:09:28.27,Default,,0,0,0,,{\i1}-[Hank] {\i0}<span style="style2">Get to the bunker!{\i0}\N{\i1}-[insects screech]{\i0}
+Dialogue: 0,0:09:28.35,0:09:31.14,Default,,0,0,0,,{\i1}Well, Hank, been good knowing ya!{\i0}
+Dialogue: 0,0:09:36.60,0:09:37.68,Default,,0,0,0,,{\i1}[Jake] Incoming!{\i0}
+Dialogue: 0,0:09:38.56,0:09:39.89,Default,,0,0,0,,{\i1}Reload. I'll beat 'em back!{\i0}
+Dialogue: 0,0:09:40.89,0:09:42.52,Default,,0,0,0,,{\i1}Woo! Come on!{\i0}
+Dialogue: 0,0:09:42.60,0:09:44.23,Default,,0,0,0,,{\i1}And they call {\i0}<span style="style2">me {\i0}{\i1}crazy?{\i0}
+Dialogue: 0,0:09:46.73,0:09:48.73,Default,,0,0,0,,{\i1}They didn't see that one coming.{\i0}
+Dialogue: 0,0:09:54.35,0:09:57.14,Default,,0,0,0,,{\i1}Jake, they're coming around you.{\i0}\N{\i1}Get outta there!{\i0}
+Dialogue: 0,0:09:57.56,0:09:58.39,Default,,0,0,0,,{\i1}Pull back!{\i0}
+Dialogue: 0,0:09:58.85,0:10:00.98,Default,,0,0,0,,{\i1}[Jake] Come on!{\i0}\N{\i1}Plenty more where that came from.{\i0}
+Dialogue: 0,0:10:02.14,0:10:03.06,Default,,0,0,0,,{\i1}Oh, shit!{\i0}
+Dialogue: 0,0:10:06.39,0:10:08.18,Default,,0,0,0,,{\i1}Come on, baby. Oh, no...{\i0}
+Dialogue: 0,0:10:11.02,0:10:13.35,Default,,0,0,0,,{\i1}Jake? Hold on, we're coming.{\i0}
+Dialogue: 0,0:10:13.73,0:10:15.77,Default,,0,0,0,,{\i1}Yeah, I'm reading you, Hank.{\i0}\N{\i1}But I figure...{\i0}
+Dialogue: 0,0:10:17.39,0:10:18.52,Default,,0,0,0,,{\i1}I'm pretty much screwed.{\i0}
+Dialogue: 0,0:10:18.60,0:10:20.39,Default,,0,0,0,,{\i1}[alarms blaring]{\i0}
+Dialogue: 0,0:10:20.69,0:10:23.07,Default,,0,0,0,,{\i1}I'm just gonna clear the field for you.{\i0}\N{\i1}Better get some cover.{\i0}
+Dialogue: 0,0:10:23.14,0:10:25.31,Default,,0,0,0,,{\i1}-Wait. Mel and I--{\i0}\N{\i1}-So, just do me a favor--{\i0}
+Dialogue: 0,0:10:25.39,0:10:28.31,Default,,0,0,0,,{\i1}-Jake!{\i0}\N<span style="style1">-Shit, he's gonna do it.{\i0}
+Dialogue: 0,0:10:28.39,0:10:29.93,Default,,0,0,0,,{\i1}-Jake!{\i0}\N<span style="style1">-Tell Helen...{\i0}
+Dialogue: 0,0:10:30.89,0:10:32.72,Default,,0,0,0,,{\i1}you tell her I died real good, okay?{\i0}
+Dialogue: 0,0:10:33.23,0:10:34.69,Default,,0,0,0,,{\i1}Jake! Yes.{\i0}
+Dialogue: 0,0:10:36.23,0:10:41.40,Default,,0,0,0,,{\i1}[increasingly faster beeping]{\i0}
+Dialogue: 0,0:10:46.81,0:10:49.10,Default,,0,0,0,,{\i1}Hank? Do you read?{\i0}
+Dialogue: 0,0:10:50.06,0:10:51.02,Default,,0,0,0,,{\i1}Hank?{\i0}
+Dialogue: 0,0:10:53.02,0:10:54.48,Default,,0,0,0,,{\i1}[radio crackling]{\i0}
+Dialogue: 0,0:10:54.77,0:10:55.69,Default,,0,0,0,,{\i1}Hank?{\i0}
+Dialogue: 0,0:10:56.89,0:10:58.52,Default,,0,0,0,,{\i1}-[Beth] {\i0}<span style="style2">Hank?{\i0}\N{\i1}-I'm here, honey.{\i0}
+Dialogue: 0,0:10:58.60,0:11:01.27,Default,,0,0,0,,{\i1}Oh, Hank, I thought I'd lost you.{\i0}
+Dialogue: 0,0:11:01.56,0:11:03.35,Default,,0,0,0,,{\i1}Jake blew his reactor.{\i0}
+Dialogue: 0,0:11:04.52,0:11:05.48,Default,,0,0,0,,{\i1}Oh, no.{\i0}
+Dialogue: 0,0:11:06.77,0:11:08.27,Default,,0,0,0,,{\i1}-Helen--{\i0}\N{\i1}-No.{\i0}
+Dialogue: 0,0:11:08.89,0:11:10.14,Default,,0,0,0,,{\i1}I'm so sorry.{\i0}
+Dialogue: 0,0:11:10.52,0:11:11.40,Default,,0,0,0,,{\i1}No!{\i0}
+Dialogue: 0,0:11:12.89,0:11:15.14,Default,,0,0,0,,{\i1}[rumbling]{\i0}
+Dialogue: 0,0:11:21.69,0:11:23.73,Default,,0,0,0,,{\i1}Mel, are you reading me?{\i0}
+Dialogue: 0,0:11:25.39,0:11:28.02,Default,,0,0,0,,{\i1}-[thumping] {\i0}\N{\i1}-Beth, what's happening?{\i0}
+Dialogue: 0,0:11:28.89,0:11:30.89,Default,,0,0,0,,{\i1}What the hell is that?{\i0}
+Dialogue: 0,0:11:31.77,0:11:33.27,Default,,0,0,0,,{\i1}[creature growling]{\i0}
+Dialogue: 0,0:11:39.48,0:11:40.94,Default,,0,0,0,,{\i1}[roars]{\i0}
+Dialogue: 0,0:11:44.60,0:11:46.89,Default,,0,0,0,,{\i1}[Hank] {\i0}<span style="style2">Beth, get to the bunker now!{\i0}
+Dialogue: 0,0:11:46.98,0:11:47.86,Default,,0,0,0,,{\i1}Hank?{\i0}
+Dialogue: 0,0:11:49.19,0:11:51.44,Default,,0,0,0,,{\i1}-Get in the bunker, Helen.{\i0}\N{\i1}-What about you?{\i0}
+Dialogue: 0,0:11:51.52,0:11:53.52,Default,,0,0,0,,{\i1}I gotta do what I can to help Hank.{\i0}
+Dialogue: 0,0:12:06.39,0:12:07.60,Default,,0,0,0,,{\i1}[keyboard clacking]{\i0}
+Dialogue: 0,0:12:07.69,0:12:09.11,Default,,0,0,0,,{\i1}[Beth] {\i0}<span style="style2">Hank, talk to me.{\i0}
+Dialogue: 0,0:12:09.19,0:12:10.36,Default,,0,0,0,,{\i1}[Hank] I'm in pursuit, hon.{\i0}
+Dialogue: 0,0:12:10.64,0:12:13.77,Default,,0,0,0,,{\i1}This thing's madder than your mother{\i0}\N{\i1}on our wedding day.{\i0}
+Dialogue: 0,0:12:14.89,0:12:16.64,Default,,0,0,0,,{\i1}[screeches in pain]{\i0}
+Dialogue: 0,0:12:16.89,0:12:17.93,Default,,0,0,0,,{\i1}Oh, fuck!{\i0}
+Dialogue: 0,0:12:30.06,0:12:30.98,Default,,0,0,0,,{\i1}What in the hell?{\i0}
+Dialogue: 0,0:12:32.48,0:12:35.73,Default,,0,0,0,,{\i1}It was supposed to be an anniversary gift.{\i0}\N{\i1}Uh, surprise?{\i0}
+Dialogue: 0,0:12:35.81,0:12:36.89,Default,,0,0,0,,{\i1}[creature snorts]{\i0}
+Dialogue: 0,0:12:37.94,0:12:38.82,Default,,0,0,0,,{\i1}Hank?{\i0}
+Dialogue: 0,0:12:39.56,0:12:40.44,Default,,0,0,0,,{\i1}Hank?{\i0}
+Dialogue: 0,0:12:44.98,0:12:45.86,Default,,0,0,0,,{\i1}[panicked breathing]{\i0}
+Dialogue: 0,0:12:49.85,0:12:50.93,Default,,0,0,0,,{\i1}[roars]{\i0}
+Dialogue: 0,0:12:51.19,0:12:52.15,Default,,0,0,0,,{\i1}Ah!{\i0}
+Dialogue: 0,0:12:53.19,0:12:54.48,Default,,0,0,0,,{\i1}They took my Jake!{\i0}
+Dialogue: 0,0:12:55.73,0:12:57.27,Default,,0,0,0,,{\i1}Fuck these things!{\i0}
+Dialogue: 0,0:12:57.94,0:12:59.44,Default,,0,0,0,,{\i1}Shit! Hank!{\i0}
+Dialogue: 0,0:13:02.14,0:13:03.72,Default,,0,0,0,,{\i1}[Mel grunts]{\i0}
+Dialogue: 0,0:13:05.98,0:13:08.36,Default,,0,0,0,,{\i1}Leave him be, you overgrown cockroach!{\i0}
+Dialogue: 0,0:13:09.60,0:13:10.52,Default,,0,0,0,,{\i1}Uh-oh!{\i0}
+Dialogue: 0,0:13:14.39,0:13:17.43,Default,,0,0,0,,{\i1}[Henry] Beth, you need to shoot{\i0}\N{\i1}right down this fucker's throat.{\i0}
+Dialogue: 0,0:13:17.94,0:13:19.27,Default,,0,0,0,,{\i1}I'll get him in position.{\i0}
+Dialogue: 0,0:13:24.48,0:13:26.73,Default,,0,0,0,,{\i1}Jake, your scarecrow better hold.{\i0}
+Dialogue: 0,0:13:28.06,0:13:28.89,Default,,0,0,0,,{\i1}[Henry] Yeah!{\i0}
+Dialogue: 0,0:13:35.69,0:13:37.11,Default,,0,0,0,,{\i1}Come on, you bastard!{\i0}
+Dialogue: 0,0:13:38.14,0:13:39.43,Default,,0,0,0,,{\i1}Light him up, honey!{\i0}
+Dialogue: 0,0:13:40.94,0:13:44.02,Default,,0,0,0,,{\i1}-You're too close!{\i0}\N<span style="style2">-{\i0}{\i1}I can't hold it much longer!{\i0}
+Dialogue: 0,0:13:45.06,0:13:46.23,Default,,0,0,0,,{\i1}No!{\i0}
+Dialogue: 0,0:13:47.73,0:13:48.56,Default,,0,0,0,,{\i1}Motherfucker!{\i0}
+Dialogue: 0,0:13:49.56,0:13:50.56,Default,,0,0,0,,{\i1}Fire!{\i0}
+Dialogue: 0,0:13:51.69,0:13:53.19,Default,,0,0,0,,{\i1}Beth, whatever you're gonna do...{\i0}
+Dialogue: 0,0:13:55.39,0:13:56.97,Default,,0,0,0,,{\i1}you'd better do it now.{\i0}
+Dialogue: 0,0:13:58.56,0:14:00.69,Default,,0,0,0,,{\i1}Take the shot, Beth!{\i0}
+Dialogue: 0,0:14:02.39,0:14:03.39,Default,,0,0,0,,{\i1}Yes!{\i0}
+Dialogue: 0,0:14:04.23,0:14:05.19,Default,,0,0,0,,{\i1}Gotcha!{\i0}
+Dialogue: 0,0:14:46.85,0:14:50.02,Default,,0,0,0,,{\i1}I've never needed a beer{\i0}\N{\i1}so bad in all my life.{\i0}
+Dialogue: 0,0:14:52.27,0:14:54.77,Default,,0,0,0,,{\i1}[sighs] You ought to go talk to her, Hank.{\i0}
+Dialogue: 0,0:14:57.56,0:14:59.19,Default,,0,0,0,,{\i1}Noble thing Jake did, Helen.{\i0}
+Dialogue: 0,0:14:59.89,0:15:00.72,Default,,0,0,0,,{\i1}Real noble.{\i0}
+Dialogue: 0,0:15:01.77,0:15:05.31,Default,,0,0,0,,{\i1}He was a fine neighbor and a true friend.{\i0}
+Dialogue: 0,0:15:06.35,0:15:07.31,Default,,0,0,0,,{\i1}[sighs]{\i0}
+Dialogue: 0,0:15:07.39,0:15:08.22,Default,,0,0,0,,{\i1}[sniffs]{\i0}
+Dialogue: 0,0:15:11.23,0:15:16.11,Default,,0,0,0,,{\i1}It ain't exactly art, but that scarecrow's{\i0}\N{\i1}finally startin' to grow on me.{\i0}
+Dialogue: 0,0:15:20.60,0:15:22.93,Default,,0,0,0,,{\i1}[country guitar music playing]{\i0}
+Dialogue: 0,0:15:30.14,0:15:32.43,Default,,0,0,0,,{\i1}[snarling]{\i0}
